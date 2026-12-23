@@ -1,0 +1,19 @@
+{
+  "name": "az.distechsol.nav",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.18.0 || >=24.11.0"
+  },
+  "scripts": {
+    "resources": "rapp resources",
+    "lint": "rapp lint",
+    "check": "rapp check",
+    "build": "rapp build",
+    "build:release": "rapp build --mode release",
+    "dev": "rapp dev"
+  },
+  "devDependencies": {
+    "@rayneo/rapp-packs": "latest"
+  }
+}

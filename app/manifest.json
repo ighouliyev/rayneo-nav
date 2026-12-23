@@ -1,0 +1,19 @@
+{
+  "package": "az.distechsol.nav",
+  "version": "0.2.0+2",
+  "name": "@string/app_name",
+  "lang": "system",
+  "icon": "res/app_icon.svg",
+  "permissions": [
+    "location",
+    "network",
+    "microphone"
+  ],
+  "networkHosts": [
+    "nav.example.com"
+  ],
+  "scenes": {
+    "glasses": "always",
+    "phone": "always"
+  }
+}

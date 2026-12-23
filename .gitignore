@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+app/src/secret.ts
+app/test/out.mjs
+app/node_modules/
+app/build/
